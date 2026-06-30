@@ -1,0 +1,37 @@
+body{
+  margin: 0; /* Removes default margin */
+  height: 100vh; /* Ensures the body takes up the full viewport height */
+  background: linear-gradient(45deg,#141e30, #243b55, #6b5b95, #f7cac9);
+  background-size: 400% 400%; /* Optional: Makes the gradient larger to enable movement */
+  animation: moveGradient 10s ease infinite; /* Optional: Adds a moving effect */
+}
+
+/* Optional: Define a keyframe animation for the moving gradient */
+@keyframes moveGradient {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+#completedTask{
+  background-color: floralwhite;
+  color: #141e30;
+  border: 5px solid red;
+}
+#completedTask:hover{
+  color: rgb(179, 187, 34);
+}
+#colorButton{
+  border: 5px solid rgb(217, 54, 54);
+}
+#taskList{
+  color: white;
+}
+#taskList:hover{
+  color: rgb(17, 0, 0);
+}
+#flagImage,#your{
+  box-shadow: 5px 10px 18px black;
+}
