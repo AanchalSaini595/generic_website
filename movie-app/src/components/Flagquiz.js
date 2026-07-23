@@ -7,6 +7,7 @@ export default function Flagquiz() {
   const [feedback, setFeedback] = useState('');
   const [score,setScore]=useState(0);
   const [buttonDisabled,setbuttonDisabled]=useState(false);
+  const [options, setOptions] = useState([]);
   const object={
     "ad": "Andorra",
     "ae": "United Arab Emirates",
